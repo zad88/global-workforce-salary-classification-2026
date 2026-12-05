@@ -1,0 +1,2 @@
+Model,Best Parameters,Accuracy,Precision,Recall,Macro F1-Score
+Logistic Regression,{'C': 1.0},0.8653333333333333,0.8657866025675739,0.8653333333333334,0.8639463670470962
